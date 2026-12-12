@@ -1412,7 +1412,7 @@
     "year": 2026,
     "semester": "8th",
     "docType": "notes",
-    "verified": false,
+    "verified": true,
     "createdAt": "2026-08-24T14:03:47.918Z",
     "fileName": "Python Notes.pdf",
     "fileSize": 851301,
