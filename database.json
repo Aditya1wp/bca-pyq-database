@@ -1555,5 +1555,22 @@
     "downloadUrl": "https://raw.githubusercontent.com/Aditya1wp/bca-pyq-database/main/uploads/bca/5th/CC-08_1797077890798.pdf",
     "uploaderName": "aditya",
     "uploader_name": "aditya"
+  },
+  {
+    "id": "1797078013472",
+    "category": "Self-Financed UG",
+    "courseName": "BCA",
+    "subjectCode": "CC-10",
+    "subjectName": "oracle",
+    "year": 2026,
+    "semester": "4th",
+    "docType": "notes",
+    "verified": false,
+    "createdAt": "2026-12-12T12:20:15.094Z",
+    "fileName": "oracle pyq solution_compressed.pdf",
+    "fileSize": 411955,
+    "downloadUrl": "https://raw.githubusercontent.com/Aditya1wp/bca-pyq-database/main/uploads/bca/4th/CC-10_1797078013472.pdf",
+    "uploaderName": "aditya",
+    "uploader_name": "aditya"
   }
 ]
