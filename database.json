@@ -1538,5 +1538,22 @@
     "downloadUrl": "https://raw.githubusercontent.com/Aditya1wp/bca-pyq-database/main/uploads/bca/4th/CC-08_1797077784410.pdf",
     "uploaderName": "aditya",
     "uploader_name": "aditya"
+  },
+  {
+    "id": "1797077890798",
+    "category": "Self-Financed UG",
+    "courseName": "BCA",
+    "subjectCode": "CC-08",
+    "subjectName": "v.b dotnet",
+    "year": 2026,
+    "semester": "5th",
+    "docType": "notes",
+    "verified": false,
+    "createdAt": "2026-12-12T12:18:12.392Z",
+    "fileName": "vb.net pyq solution.pdf",
+    "fileSize": 844797,
+    "downloadUrl": "https://raw.githubusercontent.com/Aditya1wp/bca-pyq-database/main/uploads/bca/5th/CC-08_1797077890798.pdf",
+    "uploaderName": "aditya",
+    "uploader_name": "aditya"
   }
 ]
