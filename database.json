@@ -1565,7 +1565,7 @@
     "year": 2026,
     "semester": "4th",
     "docType": "notes",
-    "verified": false,
+    "verified": true,
     "createdAt": "2026-12-12T12:20:15.094Z",
     "fileName": "oracle pyq solution_compressed.pdf",
     "fileSize": 411955,
