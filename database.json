@@ -1521,5 +1521,22 @@
     "downloadUrl": "https://raw.githubusercontent.com/Aditya1wp/bca-pyq-database/main/uploads/bca/3rd/SEC-1_1790943212183.pdf",
     "uploaderName": "Bob",
     "uploader_name": "Bob"
+  },
+  {
+    "id": "1797077784410",
+    "category": "Self-Financed UG",
+    "courseName": "BCA",
+    "subjectCode": "CC-08",
+    "subjectName": "networking",
+    "year": 2026,
+    "semester": "4th",
+    "docType": "notes",
+    "verified": false,
+    "createdAt": "2026-12-12T12:16:26.727Z",
+    "fileName": "networking pyq_compressed.pdf",
+    "fileSize": 553431,
+    "downloadUrl": "https://raw.githubusercontent.com/Aditya1wp/bca-pyq-database/main/uploads/bca/4th/CC-08_1797077784410.pdf",
+    "uploaderName": "aditya",
+    "uploader_name": "aditya"
   }
 ]
