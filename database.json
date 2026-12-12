@@ -1497,7 +1497,7 @@
     "year": 2025,
     "semester": "3rd",
     "docType": "pyq",
-    "verified": false,
+    "verified": true,
     "createdAt": "2026-10-02T12:12:52.074Z",
     "fileName": "GE-3.pdf",
     "fileSize": 584370,
