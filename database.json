@@ -1446,7 +1446,7 @@
     "year": 2025,
     "semester": "3rd",
     "docType": "pyq",
-    "verified": false,
+    "verified": true,
     "createdAt": "2026-10-02T12:09:33.752Z",
     "fileName": "CC-5.pdf",
     "fileSize": 1044325,
