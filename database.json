@@ -1572,5 +1572,22 @@
     "downloadUrl": "https://raw.githubusercontent.com/Aditya1wp/bca-pyq-database/main/uploads/bca/4th/CC-10_1797078013472.pdf",
     "uploaderName": "aditya",
     "uploader_name": "aditya"
+  },
+  {
+    "id": "1797078064239",
+    "category": "Self-Financed UG",
+    "courseName": "BCA",
+    "subjectCode": "GE-04",
+    "subjectName": "STATISTICS",
+    "year": 2026,
+    "semester": "4th",
+    "docType": "notes",
+    "verified": false,
+    "createdAt": "2026-12-12T12:21:05.843Z",
+    "fileName": "statistics pyq_compressed.pdf",
+    "fileSize": 402183,
+    "downloadUrl": "https://raw.githubusercontent.com/Aditya1wp/bca-pyq-database/main/uploads/bca/4th/GE-04_1797078064239.pdf",
+    "uploaderName": "aditya",
+    "uploader_name": "aditya"
   }
 ]
